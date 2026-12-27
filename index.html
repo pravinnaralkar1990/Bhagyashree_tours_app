@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#075b42">
+<meta name="description" content="Bhagyashree Tours and Travels - मुंबई लोकल, एअरपोर्ट, पुणे, शिर्डी आणि आउटस्टेशन बुकिंग">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Bhagyashree Tours and Travels</title>
+<style>
+:root{--green:#075b42;--gold:#f4b942;--bg:#f4f7f5;--ink:#17342a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:system-ui,"Noto Sans Devanagari",sans-serif;color:var(--ink)}
+header{background:linear-gradient(135deg,#064b37,#0b8060);color:white;padding:26px 18px 30px;border-radius:0 0 26px 26px}
+.brand{font-size:12px;letter-spacing:1px;color:#d6f3e7;font-weight:700}.hero{font-size:27px;font-weight:800;margin:8px 0}.sub{font-size:14px;line-height:1.6;color:#e5fff4}
+.car{margin:18px auto 0;background:#ffffff18;border:1px solid #ffffff35;border-radius:16px;padding:12px;text-align:center;font-size:46px}
+main{max-width:620px;margin:-12px auto 30px;padding:0 14px}.panel{background:white;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 5px 20px #17342a0d}
+h2{font-size:19px;margin:0 0 14px;color:var(--green)}label{display:block;font-size:14px;font-weight:700;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d6e2dc;border-radius:10px;font:inherit;background:#fff;color:#17342a}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.services{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.service{background:#f0f7f3;border:1px solid #dbece2;border-radius:12px;padding:12px;font-size:14px;font-weight:700}
+button{border:0;border-radius:12px;padding:14px 16px;background:#128c55;color:white;font-size:16px;font-weight:800;width:100%;cursor:pointer}
+.note{font-size:12px;color:#60756a;line-height:1.6}.contact{text-align:center;color:var(--green);font-weight:800;font-size:18px}
+footer{text-align:center;padding:20px;color:#6d8177;font-size:12px}
+@media(max-width:390px){.grid{grid-template-columns:1fr}.hero{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">BHAGYASHREE TOURS AND TRAVELS</div>
+  <div class="hero">आपला प्रवास, आमची जबाबदारी!</div>
+  <div class="sub">मुंबई लोकल • एअरपोर्ट • पुणे • शिर्डी • आउटस्टेशन<br>विश्वासार्ह प्रवासासाठी आजच बुकिंग करा.</div>
+  <div class="car" aria-label="कार">🚘</div>
+</header>
+<main>
+  <section class="panel">
+    <h2>आमच्या सेवा</h2>
+    <div class="services">
+      <div class="service">🚕 मुंबई लोकल</div><div class="service">✈️ एअरपोर्ट</div>
+      <div class="service">🛣️ मुंबई–पुणे</div><div class="service">🙏 मुंबई–शिर्डी</div>
+      <div class="service">🚗 आउटस्टेशन</div><div class="service">👨‍👩‍👧‍👦 कौटुंबिक प्रवास</div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>बुकिंगची विनंती पाठवा</h2>
+    <form id="bookingForm">
+      <label for="name">आपले पूर्ण नाव *</label><input id="name" required placeholder="नाव लिहा">
+      <div class="grid">
+        <div><label for="phone">मोबाईल नंबर *</label><input id="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकी नंबर"></div>
+        <div><label for="service">प्रवासाचा प्रकार *</label>
+          <select id="service" required><option value="">निवडा</option><option>मुंबई लोकल</option><option>एअरपोर्ट</option><option>मुंबई–पुणे</option><option>मुंबई–शिर्डी</option><option>आउटस्टेशन</option></select>
+        </div>
+      </div>
+      <label for="pickup">गाडी कुठून हवी? (Pickup) *</label><input id="pickup" required placeholder="उदा. दादर, मुंबई">
+      <label for="destination">कुठे जायचे आहे? (Destination) *</label><input id="destination" required placeholder="उदा. पुणे">
+      <div class="grid">
+        <div><label for="date">प्रवासाची तारीख *</label><input id="date" type="date" required></div>
+        <div><label for="time">वेळ *</label><input id="time" type="time" required></div>
+      </div>
+      <div class="grid">
+        <div><label for="people">प्रवासी संख्या</label><select id="people"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></div>
+        <div><label for="trip">प्रवास</label><select id="trip"><option>एकेरी</option><option>येणे-जाणे</option></select></div>
+      </div>
+      <label for="notes">अधिक माहिती (ऐच्छिक)</label><textarea id="notes" rows="3" placeholder="सामान, थांबे किंवा इतर माहिती"></textarea>
+      <p class="note">Submit केल्यावर WhatsApp उघडेल. तिथे संदेश तपासून Send करा. तुमची बुकिंग उपलब्धता आणि भाडे निश्चित झाल्यावरच कन्फर्म होईल.</p>
+      <button type="submit">WhatsApp वर बुकिंग पाठवा</button>
+    </form>
+  </section>
+  <section class="panel">
+    <h2>थेट संपर्क</h2><div class="contact">📞 8104751982</div>
+    <p class="note" style="text-align:center">Bhagyashree Tours and Travels<br>Swift Dzire • CNG • मुंबई व आउटस्टेशन सेवा</p>
+    <button type="button" onclick="window.location.href='tel:8104751982'">आता फोन करा</button>
+  </section>
+</main>
+<footer>© Bhagyashree Tours and Travels</footer>
+<script>
+const WA_NUMBER = "918104751982"; // भारताचा country code +91
+const dateInput = document.getElementById("date");
+const today = new Date(); dateInput.min = new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg = [
+ "नमस्कार! मला Bhagyashree Tours and Travels मधून गाडी बुक करायची आहे.",
+ "नाव: "+v("name"),"मोबाईल: "+v("phone"),"प्रवास: "+v("service"),
+ "Pickup: "+v("pickup"),"Destination: "+v("destination"),
+ "तारीख: "+v("date"),"वेळ: "+v("time"),"प्रवासी: "+v("people"),
+ "प्रवास प्रकार: "+v("trip"),"अधिक माहिती: "+(v("notes")||"नाही"),
+ "कृपया उपलब्धता व भाडे कळवावे. धन्यवाद."
+ ].join("\n");
+ window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
+});
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}
+</script>
+</body>
+</html>

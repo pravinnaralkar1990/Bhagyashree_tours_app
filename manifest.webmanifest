@@ -1,0 +1,11 @@
+{
+  "name": "Bhagyashree Tours and Travels",
+  "short_name": "Bhagyashree Tours",
+  "lang": "mr-IN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#075b42",
+  "description": "मराठी टॅक्सी बुकिंग ॲप"
+}
